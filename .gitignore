@@ -1,0 +1,10 @@
+# Executáveis e binários compilados
+*.exe
+*.out
+*.o
+*.app
+
+# Arquivos de sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
